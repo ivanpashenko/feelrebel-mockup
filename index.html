@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feel Rebel - 3D Tin</title>
+    <style>
+        body { margin: 0; overflow: hidden; background: #d9d9d9; font-family: sans-serif; }
+        #ui {
+            position: absolute; top: 20px; left: 20px; z-index: 100;
+            background: rgba(255, 255, 255, 0.92); padding: 14px;
+            border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+            width: 190px;
+        }
+        #ui h3 {
+            margin: 0 0 10px 0; font-size: 14px; font-weight: 700;
+        }
+        .preview-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+        }
+        .preview-btn {
+            border: 1px solid rgba(0,0,0,0.08);
+            background: white;
+            border-radius: 8px;
+            padding: 6px;
+            cursor: pointer;
+            transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+        }
+        .preview-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border-color: rgba(0,0,0,0.18);
+        }
+        .preview-btn.active {
+            border-color: #333;
+            box-shadow: 0 0 0 2px rgba(0,0,0,0.08);
+        }
+        .preview-btn img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            display: block;
+            border-radius: 5px;
+            background: #f3f3f3;
+        }
+        .preview-btn span {
+            display: block;
+            margin-top: 5px;
+            font-size: 11px;
+            line-height: 1.1;
+            text-align: center;
+        }
+    </style>
+    <script type="importmap">
+      { "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      } }
+    </script>
+</head>
+<body>
+    <div id="ui">
+        <h3>Cut versions</h3>
+        <div class="preview-grid">
+            <button class="preview-btn" data-key="earlgrey_cut" onclick="window.selectPreview(this, 'earlgrey_cut')">
+                <img src="textures/earlgrey_cut.png" alt="Earl Grey Cut">
+                <span>Earl Grey</span>
+            </button>
+            <button class="preview-btn active" data-key="lichee_cut" onclick="window.selectPreview(this, 'lichee_cut')">
+                <img src="textures/lichee_cut.png" alt="Lichee Cut">
+                <span>Lichee</span>
+            </button>
+            <button class="preview-btn" data-key="english_cut" onclick="window.selectPreview(this, 'english_cut')">
+                <img src="textures/english_cut.png" alt="English Cut">
+                <span>English</span>
+            </button>
+            <button class="preview-btn" data-key="genmaicha_cut" onclick="window.selectPreview(this, 'genmaicha_cut')">
+                <img src="textures/genmaicha_cut.png" alt="Genmaicha Cut">
+                <span>Genmaicha</span>
+            </button>
+            <button class="preview-btn" data-key="georgian_cut" onclick="window.selectPreview(this, 'georgian_cut')">
+                <img src="textures/georgian_cut.png" alt="Georgian Cut">
+                <span>Georgian</span>
+            </button>
+            <button class="preview-btn" data-key="jasmine_cut" onclick="window.selectPreview(this, 'jasmine_cut')">
+                <img src="textures/jasmine_cut.png" alt="Jasmine Cut">
+                <span>Jasmine</span>
+            </button>
+            <button class="preview-btn" data-key="matcha_cut" onclick="window.selectPreview(this, 'matcha_cut')">
+                <img src="textures/matcha_cut.png" alt="Matcha Cut">
+                <span>Matcha</span>
+            </button>
+            <button class="preview-btn" data-key="moroccan_cut" onclick="window.selectPreview(this, 'moroccan_cut')">
+                <img src="textures/moroccan_cut.png" alt="Moroccan Cut">
+                <span>Moroccan</span>
+            </button>
+            <button class="preview-btn" data-key="oolong_cut" onclick="window.selectPreview(this, 'oolong_cut')">
+                <img src="textures/oolong_cut.png" alt="Oolong Cut">
+                <span>Oolong</span>
+            </button>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
