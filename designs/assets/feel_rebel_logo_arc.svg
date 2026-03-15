@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="220" viewBox="0 0 780 220">
+  <defs>
+    <!-- Simplified arc path -->
+    <path id="curve" d="M 50,180 A 350,350 0 0,1 730,180" />
+  </defs>
+
+  <!-- Hardcoded white fill for visibility on red background -->
+  <text fill="#FFFFFF" font-family="'Times New Roman', serif" font-size="60" font-weight="bold" letter-spacing="4">
+    <textPath href="#curve" startOffset="50%" text-anchor="middle">FEEL REBEL</textPath>
+  </text>
+
+  <!-- TM symbol -->
+  <text fill="#FFFFFF" font-family="'Times New Roman', serif" font-size="18" x="650" y="80">TM</text>
+</svg>

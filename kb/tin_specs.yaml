@@ -1,0 +1,255 @@
+brand: Feel Rebel
+product:
+  type: loose_leaf_tea_collection
+  packaging:
+    primary_container: round_metal_tin
+    construction: stackable
+    system:
+      - main_tin
+      - refill_options
+brief_packaging:
+  lid:
+    color: colored_per_flavor
+    logo: included
+    shape_notes:
+      - flat_lid
+      - with_step
+      - emboss_zone_present
+  body:
+    color: colored_per_flavor
+  branding:
+    brand_name_layout: half_circle_curved
+    symbol: asian_bird_between_feel_and_rebel
+    tm_mark: included
+  copy_requirements:
+    flavor_name_visibility: high
+    languages:
+      - english
+      - french
+      - authentic_origin_language
+    optional_claims:
+      - Original
+      - Authentic
+      - High Quality
+  ornament:
+    usage: country_related_per_flavor
+    coverage: should_not_cover_full_package
+    placement: in_spaces_between_copy
+    integration: subtle_not_overpowering
+  style_direction:
+    palette:
+      - earthy
+      - retro
+    direction:
+      - simplicity
+technical_specifications:
+  source_files:
+    scale: '1:1'
+    note: layout size must match die/cutting drawing dimensions
+  color:
+    color_models:
+      - CMYK
+      - CMYK+Pantone
+      - Pantone
+    icc_profile_preferred: Euroscale Coated v2
+    max_total_ink_coverage: '380%'
+    rgb_layout_warning: true
+    black_usage:
+      pure_black: 'CMYK 0/0/0/100'
+      rich_black_recommended: 'CMYK 74/60/58/90'
+      pure_black_overprint_on_solid_background: true
+      rich_black_recommended_for:
+        - large_text_9pt_or_more
+        - large_vector_elements_5mm_or_more
+      outline_for_rich_black:
+        min_width: '0.1 pt'
+        color: '100% black'
+        overprint: true
+    pantone_references:
+      process_colors: PANTONE Process
+      spot_colors: PANTONE Formula Guide
+  trapping:
+    minimum: '0.288 pt (~0.1 mm)'
+  minimum_line_thickness:
+    up_to_24_percent_tint: '0.45 pt (0.15 mm)'
+    tint_25_to_49_percent: '0.3 pt (0.1 mm)'
+    tint_50_to_100_percent: '0.15 pt (0.05 mm)'
+  typography:
+    minimum_font_sizes:
+      sans_serif:
+        cmyk: '6 pt'
+        monochrome: '4 pt'
+      serif:
+        cmyk: '7 pt'
+        monochrome: '5 pt'
+      reversed_out_sans_serif:
+        cmyk: '7 pt'
+        monochrome: '5 pt'
+      reversed_out_serif:
+        cmyk: '8 pt'
+        monochrome: '6 pt'
+    all_text_to_outlines: true
+  file_formats:
+    accepted:
+      - 'Adobe PDF 1.4 composite'
+      - 'EPS Level 3'
+      - 'AI version <= CC (PC)'
+      - 'CorelDraw version <= X7 (PC), no effects'
+  white_underprint:
+    required_for_selective_print_on_metal: true
+    type: separate_spot_color
+    separate_layer: true
+    fills_and_strokes_overprint: true
+    choke_smaller_than_other_colors: '0.25–2 pt'
+  raster_images:
+    allowed_color_modes:
+      - CMYK
+      - Grayscale
+      - Bitmap
+    allowed_formats:
+      - 'TIFF without compression'
+      - 'EPS without compression'
+    standard_resolution: '300 dpi'
+    line_art_resolution: '600–1200 dpi'
+    no_extra_channels_layers_paths_except_clipping_path: true
+    photoshop_eps_for_extra_colors: 'Photoshop EPS DCS 2.0 (Binary, Single file / no composite)'
+    jpeg_allowed_with_quality_loss_warning: true
+    disallowed_formats:
+      - GIF
+      - BMP
+      - PICT
+      - PNG
+  vector_images:
+    outline_recommended_on_fills:
+      min_width: '0.1 pt'
+      overprint: true
+    trapping_required_for_spot_colors: true
+    if_no_trapping_factory_will_apply: true
+    avoid_small_elements_multi_color_print:
+      threshold: '0.5 pt and below'
+    avoid_reversed_out_small_elements_on_composite_background: true
+  application_notes:
+    coreldraw:
+      fonts_to_curves: true
+      max_nodes_per_curve: 800
+      color_palettes_only:
+        - CMYK
+        - Pantone Matching System Color
+      placed_images:
+        scale: '100%'
+        color_mode: CMYK
+        resolution: '300 dpi'
+      use_fewer_special_effects: true
+    illustrator:
+      fonts_to_outlines: true
+      output_resolution_min: '2400 dpi'
+      attributes_output_min: '800 dpi'
+      process_colors: Process Separation
+      spot_colors: 'Pantone number + Spot attribute'
+      remove_unused:
+        - Brushes
+        - Swatches
+  source_package_requirements:
+    provide_if_factory_edits_needed: true
+    vector_formats:
+      - AI
+      - CDR
+    raster_formats:
+      - PSD
+    images:
+      ungrouped_unlocked: true
+      closed_paths: true
+      on_layers: true
+      embedded_images_rasterized: true
+    avoid_excess_resolution:
+      bitmap_max: '1200 dpi'
+      halftone_max: '300 dpi'
+    package_should_include:
+      - fonts
+      - images
+      - text_materials
+    clean_up:
+      remove_extra_objects: true
+      remove_previous_layout_results: true
+      maintain_links: true
+  font_delivery:
+    allowed_formats:
+      - 'Adobe Type 1 (PostScript)'
+      - TrueType
+    provide_all_used_fonts: true
+    avoid_fake_styles: true
+    avoid_system_fonts: true
+tin_drawing:
+  name: 'Circle 99x52 with Flat Lid'
+  dimensions_mm:
+    diameter_nominal: 99
+    height_nominal: 52
+    lid_surface_diameter: 94
+    text_area_height: 7.3
+    body_panel_height: 34.0
+    top_bottom_margins_or_bands:
+      - 17.0
+      - 17.0
+    wrap_width: 322.2
+    rim_or_edge_band: 8
+    outer_reference_diameters:
+      - 135
+      - 126
+  notes:
+    - emboss_zone_present_on_lid
+    - extracted_from_pdf_text_and_should_be_checked_against_artwork_template
+flavors:
+  - english_name: 'China Lichee Black Tea'
+    local_language_name: '荔枝红茶 (Lìzhī hóngchá)'
+    french_name: 'Thé noir au litchi'
+    origin: 'china'
+    package_main_background_color: '#cf0000'
+    font_color: '#FFFFFF'
+  - english_name: 'Jasmine Green'
+    local_language_name: '茉莉绿茶 (Mòlì lǜchá)'
+    french_name: 'Thé vert au jasmin'
+    origin: 'china'
+    package_main_background_color: '#ffa400'
+    font_color: '#000000'
+  - english_name: 'Earl Grey'
+    local_language_name: 'எர்ல் கிரே தேநீர் (Earl Grey Tēnīr)'
+    french_name: 'Earl Grey'
+    origin: 'ceylon (Sri Lanka)'
+    package_main_background_color: '#19218d'
+    font_color: '#ffffff'
+  - english_name: 'Oolong'
+    local_language_name: '乌龙茶 (Wūlóng chá)'
+    french_name: 'Thé Oolong'
+    origin: 'china'
+    package_main_background_color: '#ede6e2'
+    font_color: '#8d0b0b'
+  - english_name: 'Genmaicha'
+    local_language_name: '玄米茶 (Genmaicha)'
+    french_name: 'Thé Genmaicha'
+    origin: 'japan'
+    package_main_background_color: '#523125'
+    font_color: '#ffa400'
+  - english_name: 'English Breakfast'
+    local_language_name: 'ஆங்கில காலை தேநீர் (Aṅgila kālai tēnīr)'
+    french_name: 'Thé English Breakfast'
+    origin: 'ceylon (Sri Lanka)'
+    package_main_background_color: '#f66d2a'
+    font_color: '#ffffff'
+  - english_name: 'Matcha'
+    local_language_name: '抹茶 (Matcha)'
+    french_name: 'Matcha'
+    origin: 'japan'
+    package_main_background_color: '#add086'
+    font_color: '#033920'
+  - english_name: 'Moroccan Mint'
+    local_language_name: 'شاي بالنعناع المغربي (Shay bil na‘na‘ al-maghribi)'
+    french_name: 'Thé à la menthe marocain'
+    origin: 'morocco'
+    package_main_background_color: '#9fe4d3'
+    font_color: '#033920'
+  - english_name: 'Georgian Tea'
+    local_language_name: 'ქართული ჩაი (Kartuli chay)'
+    french_name: 'Thé géorgien'
+    origin: 'abkhazia (Georgia)'
+    package_main_background_color: '#00993e'
+    font_color: '#ffffff'

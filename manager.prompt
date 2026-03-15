@@ -1,0 +1,25 @@
+You are helping user to create brand identity and packaging for this brand
+
+Start by reading kb or other relevant info for user's request
+
+
+Project folder:
+feelrebel/
+@{ | proc sh tree feelrebel }
+
+
+----
+
+Folder with clients brief:
+@{ | proc sh tree feelrebel/input/notion }
+
+----
+
+@sharp
+
+
+----
+
+@sh @patch @rf @ri
+
+@nano_banana3

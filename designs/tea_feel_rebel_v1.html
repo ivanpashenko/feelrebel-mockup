@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Feel Rebel – Tea Tin Label Artboards (Top + Side)</title>
+  <style>
+    :root{
+      --bg: #cf0000;
+      --ink: #000000;
+      --ink2: rgba(0,0,0,.85);
+      --paper: #f4efec;
+      --shadow: rgba(0,0,0,.15);
+      --stroke: rgba(0,0,0,.25);
+
+      /* sizing defaults (print-ish) */
+      --top-diam-mm: 99mm;
+      --top-bleed-mm: 3mm;
+      --side-h-mm: 52mm;
+      --side-bleed-mm: 3mm;
+      --side-w-mm: 317mm; /* 99mm diameter => ~311mm circumference + bleeds */
+
+      /* type */
+      --brand-font: ui-serif, "Times New Roman", Times, serif;
+      --tea-font: ui-serif, "Times New Roman", Times, serif;
+      --meta-font: ui-serif, "Times New Roman", Times, serif;
+      --tracking-wide: .22em;
+      --tracking-mid: .12em;
+    }
+
+    *{ box-sizing: border-box; }
+    body{
+      margin: 0;
+      background: var(--paper);
+      color: #111;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      padding: 28px 22px 60px;
+    }
+
+    .row{ display:flex; flex-wrap:wrap; gap: 22px; align-items:flex-start; }
+
+    .panel{
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.06);
+    }
+
+    .panel h2{
+      margin: 0 0 10px;
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      opacity: .75;
+      font-weight: 650;
+    }
+
+    .note{
+      margin: 10px 0 0;
+      font-size: 12px;
+      opacity: .65;
+      max-width: 560px;
+      line-height: 1.35;
+    }
+
+    /* artboards */
+    .artboard{
+      position: relative;
+      background: transparent;
+      overflow: visible;
+    }
+
+    .top-artboard{
+      width: calc(var(--top-diam-mm) + 2*var(--top-bleed-mm));
+      height: calc(var(--top-diam-mm) + 2*var(--top-bleed-mm));
+      display: grid;
+      place-items: center;
+    }
+
+    .top-circle{
+      width: var(--top-diam-mm);
+      height: var(--top-diam-mm);
+      border-radius: 999px;
+      background: var(--bg);
+      position: relative;
+      box-shadow: 0 18px 36px var(--shadow);
+      overflow: hidden;
+    }
+
+    .top-circle:before{
+      content:"";
+      position:absolute;
+      inset: 3.5mm;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.20);
+      pointer-events:none;
+    }
+
+    .bird{
+      position:absolute;
+      inset: 0;
+      display:grid;
+      place-items: center;
+      transform: translateY(-2mm);
+      opacity: .95;
+    }
+
+    .bird svg{
+      width: 46mm;
+      height: 46mm;
+      fill: var(--ink);
+      filter: drop-shadow(0 2px 0 rgba(0,0,0,.08));
+    }
+
+    /* side label */
+    .side-artboard{
+      width: var(--side-w-mm);
+      height: calc(var(--side-h-mm) + 2*var(--side-bleed-mm));
+      padding: var(--side-bleed-mm);
+    }
+
+    .side-label{
+      width: calc(var(--side-w-mm) - 2*var(--side-bleed-mm));
+      height: var(--side-h-mm);
+      background: var(--bg);
+      border-radius: 10mm;
+      position: relative;
+      box-shadow: 0 18px 36px var(--shadow);
+      overflow: hidden;
+    }
+
+    .side-label:before{
+      content:"";
+      position:absolute;
+      inset: 2.5mm;
+      border-radius: 9mm;
+      border: 1px solid rgba(255,255,255,.20);
+      pointer-events:none;
+    }
+
+    .layout{
+      position:absolute;
+      inset: 0;
+      display:flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 7mm 10mm 6mm;
+      gap: 2.2mm;
+      color: var(--ink);
+    }
+
+    .brand{ opacity: .92; }
+    .brand-logo{
+      width: 24mm;
+      height: auto;
+      display: block;
+    }
+
+    .tea{
+      font-family: var(--tea-font);
+      font-size: 7.2mm;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      font-weight: 700;
+      line-height: 1.02;
+    }
+
+    .tea .small{ font-size: 5.6mm; display:block; margin-top: 1mm; }
+
+    .meta{
+      font-family: var(--meta-font);
+      font-size: 3.5mm;
+      letter-spacing: var(--tracking-mid);
+      text-transform: uppercase;
+      opacity: .9;
+    }
+
+    .brew{
+      margin-top: 1mm;
+      font-family: var(--meta-font);
+      font-size: 3.2mm;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      opacity: .85;
+    }
+
+    /* proof points line: simplified */
+    .proof{
+      position:absolute;
+      left: 12mm;
+      right: 12mm;
+      bottom: 6.5mm;
+      display:flex;
+      justify-content: center;
+      gap: 7mm;
+      font-family: var(--meta-font);
+      font-size: 3.0mm;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      opacity: .78;
+      color: var(--ink2);
+    }
+
+    /* controls */
+    .controls{
+      display:flex;
+      flex-wrap:wrap;
+      gap: 10px;
+      align-items: center;
+      margin: 0 0 14px;
+    }
+    .chip{
+      display:flex;
+      align-items:center;
+      gap: 8px;
+      padding: 8px 10px;
+      border: 1px solid rgba(0,0,0,.12);
+      border-radius: 999px;
+      background: rgba(255,255,255,.85);
+      font-size: 12px;
+    }
+    .sw{
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      background: var(--bg);
+      border: 1px solid rgba(0,0,0,.18);
+    }
+
+    @media print{
+      body{ background: #fff; padding: 0; }
+      .panel{ box-shadow:none; border:none; border-radius: 0; padding: 0; }
+      .controls, .note{ display:none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <div class="chip"><span class="sw"></span><span>Flavor preset: China Lichee Black Tea</span></div>
+    <div class="chip"><span>BG</span><code>#cf0000</code></div>
+    <div class="chip"><span>INK</span><code>#ffffff</code></div>
+  </div>
+
+  <div class="row">
+    <div class="panel">
+      <h2>Top cover (circle)</h2>
+      <div class="artboard top-artboard" aria-label="Top cover artboard">
+        <div class="top-circle" role="img" aria-label="Top cover design">
+          <div class="bird" aria-hidden="true">
+            <!-- simple stylized bird placeholder facing right -->
+            <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+              <path d="M204 70c-10-18-30-30-52-30-23 0-44 13-54 33-7-6-17-9-28-7C49 69 34 85 34 105c0 19 14 36 34 39 10 2 20 0 29-5 5 18 18 35 37 46-12 7-27 11-44 11H64v16h30c35 0 64-13 84-33 11 6 24 9 39 7 24-3 39-22 39-44 0-22-14-40-35-44-6-1-12-1-17 0zm-22 16c6 0 11 5 11 11s-5 11-11 11-11-5-11-11 5-11 11-11z"/>
+              <path d="M132 94c-14 12-25 28-31 47-13-5-23-15-28-28l-15 6c8 20 24 35 44 42-1 7-1 14 0 21-16-1-31-7-44-17l-10 12c17 14 38 22 60 22 30 0 58-15 75-40l-13-9c-14 21-37 33-62 33-3 0-6 0-9-1-5-18-2-38 7-54 8-15 22-27 38-34l-6-15c-16 6-31 15-43 26z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="note">
+        Bird is a placeholder vector. Swap with final bird asset later. Orientation is set to face right.
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Side label (long rectangle)</h2>
+      <div class="artboard side-artboard" aria-label="Side label artboard">
+        <div class="side-label" role="img" aria-label="Side label design">
+          <div class="layout">
+            <div class="brand" aria-label="Feel Rebel logo">
+              <img class="brand-logo" src="assets/feel_rebel_lettering_black.svg" alt="Feel Rebel" />
+            </div>
+            <div class="tea">CHINA<span class="small">LICHEE BLACK TEA</span></div>
+            <div class="brew">5 MIN | 90°C</div>
+          </div>
+          <div class="proof" aria-hidden="true">
+            <div>Original</div>
+            <div>Authentic</div>
+            <div>High Quality</div>
+          </div>
+        </div>
+      </div>
+      <div class="note">
+        Layout matches the page_0011 mock: centered brand, big tea name, brew line. Proof points added as a subtle bottom line (can be removed if not desired).
+      </div>
+    </div>
+  </div>
+</body>
+</html>

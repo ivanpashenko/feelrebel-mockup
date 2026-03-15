@@ -1,0 +1,176 @@
+brand_text:
+  brand_name: "Feel Rebel"
+  logo_layout: half_circle_curved
+  symbol: asian_bird_between_feel_and_rebel
+  tm_mark: true
+
+global_copy:
+  claims:
+    - "Original"
+    - "Authentic"
+    - "High Quality"
+  brew_info:
+    steep_time: "5 MIN"
+    water_temperature: "90°C"
+    display: "5 MIN | 90°C"
+
+packaging_copy_rules:
+  flavor_name_visibility: high
+  languages_required:
+    - english
+    - french
+    - authentic_origin_language
+
+products:
+  - key: china_lichee_black_tea
+    tea_name_en: "China Lichee Black Tea"
+    tea_name_local: "荔枝红茶 (Lìzhī hóngchá)"
+    tea_name_fr: "Thé noir au litchi"
+    origin: "china"
+    background_color: "#cf0000"
+    font_color: "#FFFFFF"
+    mandatory_text:
+      - "Feel Rebel"
+      - "China Lichee Black Tea"
+      - "荔枝红茶 (Lìzhī hóngchá)"
+      - "Thé noir au litchi"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: jasmine_green
+    tea_name_en: "Jasmine Green"
+    tea_name_local: "茉莉绿茶 (Mòlì lǜchá)"
+    tea_name_fr: "Thé vert au jasmin"
+    origin: "china"
+    background_color: "#ffa400"
+    font_color: "#000000"
+    mandatory_text:
+      - "Feel Rebel"
+      - "Jasmine Green"
+      - "茉莉绿茶 (Mòlì lǜchá)"
+      - "Thé vert au jasmin"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: earl_grey
+    tea_name_en: "Earl Grey"
+    tea_name_local: "எர்ல் கிரே தேநீர் (Earl Grey Tēnīr)"
+    tea_name_fr: "Earl Grey"
+    origin: "ceylon (Sri Lanka)"
+    background_color: "#19218d"
+    font_color: "#ffffff"
+    mandatory_text:
+      - "Feel Rebel"
+      - "Earl Grey"
+      - "எர்ல் கிரே தேநீர் (Earl Grey Tēnīr)"
+      - "Earl Grey"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: oolong
+    tea_name_en: "Oolong"
+    tea_name_local: "乌龙茶 (Wūlóng chá)"
+    tea_name_fr: "Thé Oolong"
+    origin: "china"
+    background_color: "#ede6e2"
+    font_color: "#8d0b0b"
+    mandatory_text:
+      - "Feel Rebel"
+      - "Oolong"
+      - "乌龙茶 (Wūlóng chá)"
+      - "Thé Oolong"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: genmaicha
+    tea_name_en: "Genmaicha"
+    tea_name_local: "玄米茶 (Genmaicha)"
+    tea_name_fr: "Thé Genmaicha"
+    origin: "japan"
+    background_color: "#523125"
+    font_color: "#ffa400"
+    mandatory_text:
+      - "Feel Rebel"
+      - "Genmaicha"
+      - "玄米茶 (Genmaicha)"
+      - "Thé Genmaicha"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: english_breakfast
+    tea_name_en: "English Breakfast"
+    tea_name_local: "ஆங்கில காலை தேநீர் (Aṅgila kālai tēnīr)"
+    tea_name_fr: "Thé English Breakfast"
+    origin: "ceylon (Sri Lanka)"
+    background_color: "#f66d2a"
+    font_color: "#ffffff"
+    mandatory_text:
+      - "Feel Rebel"
+      - "English Breakfast"
+      - "ஆங்கில காலை தேநீர் (Aṅgila kālai tēnīr)"
+      - "Thé English Breakfast"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: matcha
+    tea_name_en: "Matcha"
+    tea_name_local: "抹茶 (Matcha)"
+    tea_name_fr: "Matcha"
+    origin: "japan"
+    background_color: "#add086"
+    font_color: "#033920"
+    mandatory_text:
+      - "Feel Rebel"
+      - "Matcha"
+      - "抹茶 (Matcha)"
+      - "Matcha"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: moroccan_mint
+    tea_name_en: "Moroccan Mint"
+    tea_name_local: "شاي بالنعناع المغربي (Shay bil na‘na‘ al-maghribi)"
+    tea_name_fr: "Thé à la menthe marocain"
+    origin: "morocco"
+    background_color: "#9fe4d3"
+    font_color: "#033920"
+    mandatory_text:
+      - "Feel Rebel"
+      - "Moroccan Mint"
+      - "شاي بالنعناع المغربي (Shay bil na‘na‘ al-maghribi)"
+      - "Thé à la menthe marocain"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
+
+  - key: georgian_tea
+    tea_name_en: "Georgian Tea"
+    tea_name_local: "ქართული ჩაი (Kartuli chay)"
+    tea_name_fr: "Thé géorgien"
+    origin: "abkhazia (Georgia)"
+    background_color: "#00993e"
+    font_color: "#ffffff"
+    mandatory_text:
+      - "Feel Rebel"
+      - "Georgian Tea"
+      - "ქართული ჩაი (Kartuli chay)"
+      - "Thé géorgien"
+      - "Original"
+      - "Authentic"
+      - "High Quality"
+      - "5 MIN | 90°C"
